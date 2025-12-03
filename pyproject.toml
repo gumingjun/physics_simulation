@@ -1,0 +1,14 @@
+[project]
+name = "physics-simulation"
+version = "0.1.0"
+description = "Interactive Physics Experiment Simulator"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "streamlit",
+    "ipywidgets",
+    "pandas<2.0.0",
+]
